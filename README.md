@@ -48,12 +48,12 @@ Total: **139,126** lines of code across **144** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 1 | 1 | 0 | 4 | 2 | 42 |
-| last60d | 2026-10-05 | 4 | 3 | 0 | 14 | 3 | 221 |
-| 90d | 2026-09-05 | 9 | 5 | 0 | 24 | 3 | 436 |
-| last180d | 2026-06-07 | 27 | 16 | 0 | 41 | 4 | 1302 |
-| 360d | 2025-12-09 | 32 | 19 | 0 | 73 | 4 | 1849 |
-| last720d | 2024-12-14 | 52 | 103 | 0 | 226 | 5 | 3189 |
+| 30d | 2026-11-05 | 1 | 1 | 0 | 4 | 2 | 42 |
+| last60d | 2026-10-06 | 4 | 3 | 0 | 14 | 3 | 221 |
+| 90d | 2026-09-06 | 9 | 5 | 0 | 24 | 3 | 436 |
+| last180d | 2026-06-08 | 27 | 16 | 0 | 41 | 4 | 1302 |
+| 360d | 2025-12-10 | 32 | 19 | 0 | 70 | 4 | 1849 |
+| last720d | 2024-12-15 | 52 | 103 | 0 | 226 | 5 | 3188 |
 
 ## Release assets
 
@@ -71,4 +71,4 @@ Install metadata for kew lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T03:34:26Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T09:01:56Z._
