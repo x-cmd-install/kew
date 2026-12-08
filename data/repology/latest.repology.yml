@@ -1,47 +1,42 @@
-- repo: manjaro_unstable
-  subrepo: extra
+- repo: devuan_unstable
+  subrepo: unstable/main
   srcname: kew
-  binname: kew
+  binnames:
+    - kew
   visiblename: kew
-  version: 4.4.3
-  origversion: 4.4.3-1
-  status: newest
-  summary: Music for the Shell
-  licenses:
-    - GPL-2.0-or-later
-- repo: nix_stable_24_05
-  srcname: kew
-  visiblename: kew
-  version: 1.5.2
-  origversion: null
+  version: 4.2.7
+  origversion: 4.2.7+ds-1
   status: outdated
-  summary: A command-line music player for Linux
   maintainers:
-    - riches_tweaks0o@icloud.com
-  licenses:
-    - GPL-2.0-only
-- repo: nix_stable_24_11
+    - werdahias@debian.org
+  categories:
+    - misc
+- repo: nix_stable_25_11
   srcname: kew
   visiblename: kew
-  version: 1.5.2
+  version: 3.7.3
   origversion: null
   status: outdated
   summary: Command-line music player for Linux
   maintainers:
     - riches_tweaks0o@icloud.com
+    - m@matteopacini.me
   licenses:
     - GPL-2.0-only
-- repo: manjaro_stable
-  subrepo: extra
+- repo: terra_rawhide
   srcname: kew
   binname: kew
   visiblename: kew
   version: 4.4.3
-  origversion: 4.4.3-1
+  origversion: 4.4.3-1.fcrawhide
   status: newest
   summary: Music for the Shell
+  maintainers:
+    - owen@fyralabs.com
   licenses:
     - GPL-2.0-or-later
+  categories:
+    - Unspecified
 - repo: alpine_edge
   subrepo: testing
   srcname: kew
@@ -107,17 +102,6 @@
     - arcpie@aur
   licenses:
     - GPL2
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: kew
-  binname: kew
-  visiblename: kew
-  version: 4.4.3
-  origversion: 4.4.3-1
-  status: newest
-  summary: Music for the Shell
-  licenses:
-    - GPL-2.0-or-later
 - repo: debian_13
   subrepo: trixie/main
   srcname: kew
@@ -133,19 +117,6 @@
     - misc
 - repo: debian_unstable
   subrepo: sid/main
-  srcname: kew
-  binnames:
-    - kew
-  visiblename: kew
-  version: 4.2.7
-  origversion: 4.2.7+ds-1
-  status: outdated
-  maintainers:
-    - werdahias@debian.org
-  categories:
-    - misc
-- repo: devuan_unstable
-  subrepo: unstable/main
   srcname: kew
   binnames:
     - kew
@@ -274,22 +245,65 @@
     - GPL-2 MIT || ( Unlicense MIT-0 )
   categories:
     - media-sound
-- repo: nix_stable_25_05
+- repo: manjaro_stable
+  subrepo: extra
+  srcname: kew
+  binname: kew
+  visiblename: kew
+  version: 4.4.3
+  origversion: 4.4.3-1
+  status: newest
+  summary: Music for the Shell
+  licenses:
+    - GPL-2.0-or-later
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: kew
+  binname: kew
+  visiblename: kew
+  version: 4.4.3
+  origversion: 4.4.3-1
+  status: newest
+  summary: Music for the Shell
+  licenses:
+    - GPL-2.0-or-later
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: kew
+  binname: kew
+  visiblename: kew
+  version: 4.4.3
+  origversion: 4.4.3-1
+  status: newest
+  summary: Music for the Shell
+  licenses:
+    - GPL-2.0-or-later
+- repo: nix_stable_24_05
   srcname: kew
   visiblename: kew
-  version: 3.2.0
+  version: 1.5.2
+  origversion: null
+  status: outdated
+  summary: A command-line music player for Linux
+  maintainers:
+    - riches_tweaks0o@icloud.com
+  licenses:
+    - GPL-2.0-only
+- repo: nix_stable_24_11
+  srcname: kew
+  visiblename: kew
+  version: 1.5.2
   origversion: null
   status: outdated
   summary: Command-line music player for Linux
   maintainers:
     - riches_tweaks0o@icloud.com
-    - m@matteopacini.me
   licenses:
     - GPL-2.0-only
-- repo: nix_stable_25_11
+- repo: nix_stable_25_05
   srcname: kew
   visiblename: kew
-  version: 3.7.3
+  version: 3.2.0
   origversion: null
   status: outdated
   summary: Command-line music player for Linux
@@ -308,6 +322,18 @@
   maintainers:
     - riches_tweaks0o@icloud.com
     - m@matteopacini.me
+  licenses:
+    - GPL-2.0-only
+- repo: nix_stable_26_11
+  srcname: kew
+  visiblename: kew
+  version: 4.4.2
+  origversion: null
+  status: outdated
+  summary: Command-line music player for Linux
+  maintainers:
+    - riches_tweaks0o@icloud.com
+    - ddogfoodd@github
   licenses:
     - GPL-2.0-only
 - repo: nix_unstable
@@ -347,27 +373,16 @@
     - kew-debugsource
     - kew-lang
   visiblename: kew
-  version: 4.4.1
-  origversion: 4.4.1-92.2
-  status: outdated
+  version: 4.4.3
+  origversion: 4.4.3-93.1
+  status: newest
   summary: A command-line music player
   licenses:
     - GPL-2.0-only
   categories:
     - Unspecified
-- repo: parabola
-  subrepo: extra
-  srcname: kew
-  binname: kew
-  visiblename: kew
-  version: 4.4.2
-  origversion: 4.4.2-1
-  status: outdated
-  summary: Music for the Shell
-  licenses:
-    - GPL-2.0-or-later
 - repo: parrot
-  subrepo: parrot-updates/main
+  subrepo: parrot/main
   srcname: kew
   binnames:
     - kew
@@ -380,7 +395,7 @@
   categories:
     - misc
 - repo: parrot
-  subrepo: parrot/main
+  subrepo: parrot-updates/main
   srcname: kew
   binnames:
     - kew
@@ -470,7 +485,7 @@
 - repo: slackbuilds
   srcname: audio/kew
   visiblename: audio/kew
-  version: 4.4.1
+  version: 4.4.2
   origversion: null
   status: outdated
   maintainers:
@@ -519,23 +534,9 @@
   srcname: kew
   binname: kew
   visiblename: kew
-  version: 4.4.2
-  origversion: 4.4.2-1.fcrawhide
-  status: outdated
-  summary: Music for the Shell
-  maintainers:
-    - owen@fyralabs.com
-  licenses:
-    - GPL-2.0-or-later
-  categories:
-    - Unspecified
-- repo: terra_rawhide
-  srcname: kew
-  binname: kew
-  visiblename: kew
-  version: 4.4.2
-  origversion: 4.4.2-1.fcrawhide
-  status: outdated
+  version: 4.4.3
+  origversion: 4.4.3-1.fcrawhide
+  status: newest
   summary: Music for the Shell
   maintainers:
     - owen@fyralabs.com
@@ -547,9 +548,9 @@
   srcname: kew
   binname: kew-debuginfo
   visiblename: kew-debuginfo
-  version: 4.4.2
-  origversion: 4.4.2-1.fcrawhide
-  status: outdated
+  version: 4.4.3
+  origversion: 4.4.3-1.fcrawhide
+  status: newest
   summary: Debug information for package kew
   maintainers:
     - owen@fyralabs.com
@@ -561,9 +562,9 @@
   srcname: kew
   binname: kew-debuginfo
   visiblename: kew-debuginfo
-  version: 4.4.2
-  origversion: 4.4.2-1.fcrawhide
-  status: outdated
+  version: 4.4.3
+  origversion: 4.4.3-1.fcrawhide
+  status: newest
   summary: Debug information for package kew
   maintainers:
     - owen@fyralabs.com
@@ -575,9 +576,9 @@
   srcname: kew
   binname: kew-debugsource
   visiblename: kew-debugsource
-  version: 4.4.2
-  origversion: 4.4.2-1.fcrawhide
-  status: outdated
+  version: 4.4.3
+  origversion: 4.4.3-1.fcrawhide
+  status: newest
   summary: Debug sources for package kew
   maintainers:
     - owen@fyralabs.com
@@ -589,9 +590,9 @@
   srcname: kew
   binname: kew-debugsource
   visiblename: kew-debugsource
-  version: 4.4.2
-  origversion: 4.4.2-1.fcrawhide
-  status: outdated
+  version: 4.4.3
+  origversion: 4.4.3-1.fcrawhide
+  status: newest
   summary: Debug sources for package kew
   maintainers:
     - owen@fyralabs.com
