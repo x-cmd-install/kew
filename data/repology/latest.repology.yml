@@ -1,16 +1,3 @@
-- repo: devuan_unstable
-  subrepo: unstable/main
-  srcname: kew
-  binnames:
-    - kew
-  visiblename: kew
-  version: 4.2.7
-  origversion: 4.2.7+ds-1
-  status: outdated
-  maintainers:
-    - werdahias@debian.org
-  categories:
-    - misc
 - repo: nix_stable_25_11
   srcname: kew
   visiblename: kew
@@ -117,6 +104,19 @@
     - misc
 - repo: debian_unstable
   subrepo: sid/main
+  srcname: kew
+  binnames:
+    - kew
+  visiblename: kew
+  version: 4.2.7
+  origversion: 4.2.7+ds-1
+  status: outdated
+  maintainers:
+    - werdahias@debian.org
+  categories:
+    - misc
+- repo: devuan_unstable
+  subrepo: unstable/main
   srcname: kew
   binnames:
     - kew
@@ -312,6 +312,20 @@
     - m@matteopacini.me
   licenses:
     - GPL-2.0-only
+- repo: terra_rawhide
+  srcname: kew
+  binname: kew
+  visiblename: kew
+  version: 4.4.3
+  origversion: 4.4.3-1.fcrawhide
+  status: newest
+  summary: Music for the Shell
+  maintainers:
+    - owen@fyralabs.com
+  licenses:
+    - GPL-2.0-or-later
+  categories:
+    - Unspecified
 - repo: nix_stable_26_05
   srcname: kew
   visiblename: kew
@@ -339,13 +353,14 @@
 - repo: nix_unstable
   srcname: kew
   visiblename: kew
-  version: 4.4.2
+  version: 4.4.3
   origversion: null
-  status: outdated
+  status: newest
   summary: Command-line music player for Linux
   maintainers:
     - riches_tweaks0o@icloud.com
     - ddogfoodd@github
+    - m@matteopacini.me
   licenses:
     - GPL-2.0-only
 - repo: opensuse_tumbleweed
@@ -357,9 +372,9 @@
     - kew-debugsource
     - kew-lang
   visiblename: kew
-  version: 4.4.1
-  origversion: 4.4.1-2.1
-  status: outdated
+  version: 4.4.3
+  origversion: 4.4.3-1.1
+  status: newest
   summary: A command-line music player
   licenses:
     - GPL-2.0-only
@@ -374,7 +389,7 @@
     - kew-lang
   visiblename: kew
   version: 4.4.3
-  origversion: 4.4.3-93.1
+  origversion: 4.4.3-96.2
   status: newest
   summary: A command-line music player
   licenses:
@@ -382,7 +397,7 @@
   categories:
     - Unspecified
 - repo: parrot
-  subrepo: parrot/main
+  subrepo: parrot-updates/main
   srcname: kew
   binnames:
     - kew
@@ -395,7 +410,7 @@
   categories:
     - misc
 - repo: parrot
-  subrepo: parrot-updates/main
+  subrepo: parrot/main
   srcname: kew
   binnames:
     - kew
@@ -530,20 +545,6 @@
   summary: Music for the Shell
   maintainers:
     - termux@github
-- repo: terra_rawhide
-  srcname: kew
-  binname: kew
-  visiblename: kew
-  version: 4.4.3
-  origversion: 4.4.3-1.fcrawhide
-  status: newest
-  summary: Music for the Shell
-  maintainers:
-    - owen@fyralabs.com
-  licenses:
-    - GPL-2.0-or-later
-  categories:
-    - Unspecified
 - repo: terra_rawhide
   srcname: kew
   binname: kew-debuginfo
