@@ -48,12 +48,12 @@ x install kew
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 0 | 0 | 0 | 3 | 2 | 22 |
-| last60d | 2026-10-13 | 3 | 1 | 0 | 11 | 2 | 156 |
-| 90d | 2026-09-13 | 8 | 5 | 0 | 21 | 3 | 411 |
-| last180d | 2026-06-15 | 27 | 16 | 0 | 41 | 4 | 1226 |
-| 360d | 2025-12-17 | 29 | 19 | 0 | 67 | 4 | 1846 |
-| last720d | 2024-12-22 | 52 | 102 | 0 | 226 | 5 | 3189 |
+| 30d | 2026-11-13 | 0 | 0 | 0 | 3 | 2 | 16 |
+| last60d | 2026-10-14 | 2 | 1 | 0 | 11 | 2 | 104 |
+| 90d | 2026-09-14 | 8 | 5 | 0 | 21 | 3 | 400 |
+| last180d | 2026-06-16 | 27 | 16 | 0 | 41 | 4 | 1074 |
+| 360d | 2025-12-18 | 29 | 19 | 0 | 66 | 4 | 1845 |
+| last720d | 2024-12-23 | 52 | 102 | 0 | 226 | 5 | 3189 |
 
 ## Release 资产
 
@@ -61,23 +61,6 @@ x install kew
 |------|-----:|----------|
 | [kew-4.4.3-windows-x64.exe](https://github.com/ravachol/kew/releases/download/v4.4.3/kew-4.4.3-windows-x64.exe) | 7.5 MiB | `native/win/x64` |
 | [kew.flatpak](https://github.com/ravachol/kew/releases/download/v4.4.3/kew.flatpak) | 1.8 MiB | `other` |
-
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/kew) 上共有 **55** 个发行版报告此项目。**17** 个 ✅ 已是最新上游版本，**32** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `4.2.7` | ⚠️ outdated |
-| Debian 13 | `3.2.0` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `3.7.3` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `2.4.2` | ⚠️ outdated |
-| Arch | `4.4.3` | ✅ latest |
-| Homebrew | `4.4.3` | ✅ latest |
-| Nix unstable | `4.4.3` | ✅ latest |
-| Void | `4.4.2` | ⚠️ outdated |
-| Alpine edge | `4.2.7` | ⚠️ outdated |
-| openSUSE Tumbleweed | `4.4.3` | ✅ latest |
 
 ## 改进这些数据
 
@@ -88,4 +71,4 @@ kew 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261212.yml` · 2026-12-12T15:15:06Z._
+_数据快照: `data/card/261213.yml` · 2026-12-13T14:44:24Z._

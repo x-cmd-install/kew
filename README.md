@@ -48,12 +48,12 @@ Total: **139,127** lines of code across **144** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 0 | 0 | 0 | 3 | 2 | 22 |
-| last60d | 2026-10-13 | 3 | 1 | 0 | 11 | 2 | 156 |
-| 90d | 2026-09-13 | 8 | 5 | 0 | 21 | 3 | 411 |
-| last180d | 2026-06-15 | 27 | 16 | 0 | 41 | 4 | 1226 |
-| 360d | 2025-12-17 | 29 | 19 | 0 | 67 | 4 | 1846 |
-| last720d | 2024-12-22 | 52 | 102 | 0 | 226 | 5 | 3189 |
+| 30d | 2026-11-13 | 0 | 0 | 0 | 3 | 2 | 16 |
+| last60d | 2026-10-14 | 2 | 1 | 0 | 11 | 2 | 104 |
+| 90d | 2026-09-14 | 8 | 5 | 0 | 21 | 3 | 400 |
+| last180d | 2026-06-16 | 27 | 16 | 0 | 41 | 4 | 1074 |
+| 360d | 2025-12-18 | 29 | 19 | 0 | 66 | 4 | 1845 |
+| last720d | 2024-12-23 | 52 | 102 | 0 | 226 | 5 | 3189 |
 
 ## Release assets
 
@@ -61,23 +61,6 @@ Total: **139,127** lines of code across **144** files in the top 5 languages.
 |-------|-----:|--------|
 | [kew-4.4.3-windows-x64.exe](https://github.com/ravachol/kew/releases/download/v4.4.3/kew-4.4.3-windows-x64.exe) | 7.5 MiB | `native/win/x64` |
 | [kew.flatpak](https://github.com/ravachol/kew/releases/download/v4.4.3/kew.flatpak) | 1.8 MiB | `other` |
-
-## Distribution status
-
-Reported by **55** distros on [repology.org](https://repology.org/project/kew). **17** are ✅ on the latest upstream release, **32** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `4.2.7` | ⚠️ outdated |
-| Debian 13 | `3.2.0` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `3.7.3` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `2.4.2` | ⚠️ outdated |
-| Arch | `4.4.3` | ✅ latest |
-| Homebrew | `4.4.3` | ✅ latest |
-| Nix unstable | `4.4.3` | ✅ latest |
-| Void | `4.4.2` | ⚠️ outdated |
-| Alpine edge | `4.2.7` | ⚠️ outdated |
-| openSUSE Tumbleweed | `4.4.3` | ✅ latest |
 
 ## Improve this data
 
@@ -88,4 +71,4 @@ Install metadata for kew lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T15:15:06Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T14:44:23Z._
