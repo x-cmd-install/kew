@@ -38,22 +38,22 @@ Total: **139,127** lines of code across **144** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 3,244 · **Forks**: 113 · **Open issues**: 379 · **Contributors**: 60
+- **Stars**: 3,243 · **Forks**: 113 · **Open issues**: 380 · **Contributors**: 60
 
 ## Totals (cumulative)
 
-- **Releases**: 96 · **Merged PRs**: 134 · **Open PRs**: 0 · **Closed issues**: 374 · **Open issues**: 5 · **Commits**: 3888
+- **Releases**: 96 · **Merged PRs**: 134 · **Open PRs**: 0 · **Closed issues**: 374 · **Open issues**: 6 · **Commits**: 3888
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 0 | 0 | 0 | 3 | 2 | 16 |
-| last60d | 2026-10-14 | 2 | 1 | 0 | 11 | 2 | 104 |
-| 90d | 2026-09-14 | 8 | 5 | 0 | 21 | 3 | 400 |
-| last180d | 2026-06-16 | 27 | 16 | 0 | 41 | 4 | 1074 |
-| 360d | 2025-12-18 | 29 | 19 | 0 | 66 | 4 | 1845 |
-| last720d | 2024-12-23 | 52 | 102 | 0 | 226 | 5 | 3189 |
+| 30d | 2026-11-14 | 0 | 0 | 0 | 3 | 3 | 16 |
+| last60d | 2026-10-15 | 2 | 1 | 0 | 11 | 3 | 104 |
+| 90d | 2026-09-15 | 8 | 5 | 0 | 21 | 4 | 400 |
+| last180d | 2026-06-17 | 27 | 16 | 0 | 41 | 5 | 1074 |
+| 360d | 2025-12-19 | 29 | 19 | 0 | 65 | 5 | 1845 |
+| last720d | 2024-12-24 | 52 | 102 | 0 | 226 | 6 | 3189 |
 
 ## Release assets
 
@@ -71,4 +71,4 @@ Install metadata for kew lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T14:44:23Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T15:14:45Z._
