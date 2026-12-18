@@ -1,29 +1,3 @@
-- repo: nix_stable_25_11
-  srcname: kew
-  visiblename: kew
-  version: 3.7.3
-  origversion: null
-  status: outdated
-  summary: Command-line music player for Linux
-  maintainers:
-    - riches_tweaks0o@icloud.com
-    - m@matteopacini.me
-  licenses:
-    - GPL-2.0-only
-- repo: terra_rawhide
-  srcname: kew
-  binname: kew
-  visiblename: kew
-  version: 4.4.3
-  origversion: 4.4.3-1.fcrawhide
-  status: newest
-  summary: Music for the Shell
-  maintainers:
-    - owen@fyralabs.com
-  licenses:
-    - GPL-2.0-or-later
-  categories:
-    - Unspecified
 - repo: alpine_edge
   subrepo: testing
   srcname: kew
@@ -73,6 +47,17 @@
   visiblename: kew
   version: 4.4.3
   origversion: 4.4.3-1
+  status: outdated
+  summary: Music for the Shell
+  licenses:
+    - GPL-2.0-or-later
+- repo: arch_testing
+  subrepo: extra-testing
+  srcname: kew
+  binname: kew
+  visiblename: kew
+  version: 4.4.5
+  origversion: 4.4.5-1
   status: newest
   summary: Music for the Shell
   licenses:
@@ -134,7 +119,7 @@
   visiblename: multimedia/kew
   version: 4.4.3
   origversion: null
-  status: newest
+  status: outdated
   summary: Command-line music player with the terminal user interface (TUI)
   maintainers:
     - yuri@freebsd.org
@@ -182,7 +167,7 @@
 - repo: homebrew
   srcname: kew
   visiblename: kew
-  version: 4.4.3
+  version: 4.4.5
   origversion: null
   status: newest
   summary: Command-line music player
@@ -252,7 +237,7 @@
   visiblename: kew
   version: 4.4.3
   origversion: 4.4.3-1
-  status: newest
+  status: outdated
   summary: Music for the Shell
   licenses:
     - GPL-2.0-or-later
@@ -263,7 +248,7 @@
   visiblename: kew
   version: 4.4.3
   origversion: 4.4.3-1
-  status: newest
+  status: outdated
   summary: Music for the Shell
   licenses:
     - GPL-2.0-or-later
@@ -274,7 +259,7 @@
   visiblename: kew
   version: 4.4.3
   origversion: 4.4.3-1
-  status: newest
+  status: outdated
   summary: Music for the Shell
   licenses:
     - GPL-2.0-or-later
@@ -312,20 +297,18 @@
     - m@matteopacini.me
   licenses:
     - GPL-2.0-only
-- repo: terra_rawhide
+- repo: nix_stable_25_11
   srcname: kew
-  binname: kew
   visiblename: kew
-  version: 4.4.3
-  origversion: 4.4.3-1.fcrawhide
-  status: newest
-  summary: Music for the Shell
+  version: 3.7.3
+  origversion: null
+  status: outdated
+  summary: Command-line music player for Linux
   maintainers:
-    - owen@fyralabs.com
+    - riches_tweaks0o@icloud.com
+    - m@matteopacini.me
   licenses:
-    - GPL-2.0-or-later
-  categories:
-    - Unspecified
+    - GPL-2.0-only
 - repo: nix_stable_26_05
   srcname: kew
   visiblename: kew
@@ -355,7 +338,7 @@
   visiblename: kew
   version: 4.4.3
   origversion: null
-  status: newest
+  status: outdated
   summary: Command-line music player for Linux
   maintainers:
     - riches_tweaks0o@icloud.com
@@ -374,7 +357,7 @@
   visiblename: kew
   version: 4.4.3
   origversion: 4.4.3-1.1
-  status: newest
+  status: outdated
   summary: A command-line music player
   licenses:
     - GPL-2.0-only
@@ -390,14 +373,14 @@
   visiblename: kew
   version: 4.4.3
   origversion: 4.4.3-96.2
-  status: newest
+  status: outdated
   summary: A command-line music player
   licenses:
     - GPL-2.0-only
   categories:
     - Unspecified
 - repo: parrot
-  subrepo: parrot-updates/main
+  subrepo: parrot/main
   srcname: kew
   binnames:
     - kew
@@ -410,7 +393,7 @@
   categories:
     - misc
 - repo: parrot
-  subrepo: parrot/main
+  subrepo: parrot-updates/main
   srcname: kew
   binnames:
     - kew
@@ -452,7 +435,7 @@
   visiblename: audio/kew
   version: 4.4.3
   origversion: null
-  status: newest
+  status: outdated
   summary: Terminal music player with album art
   maintainers:
     - ktnb@netbsd.org
@@ -511,7 +494,7 @@
   srcname: kew
   binname: kew
   visiblename: kew
-  version: 4.4.2
+  version: 4.4.3
   origversion: null
   status: outdated
   summary: Terminal music player
@@ -525,7 +508,7 @@
   srcname: kew
   binname: kew-dbginfo
   visiblename: kew-dbginfo
-  version: 4.4.2
+  version: 4.4.3
   origversion: null
   status: outdated
   summary: Debug symbols for kew
@@ -539,7 +522,7 @@
   srcname: kew
   binname: kew
   visiblename: kew
-  version: 4.4.3
+  version: 4.4.5
   origversion: null
   status: newest
   summary: Music for the Shell
@@ -547,25 +530,25 @@
     - termux@github
 - repo: terra_rawhide
   srcname: kew
-  binname: kew-debuginfo
-  visiblename: kew-debuginfo
-  version: 4.4.3
-  origversion: 4.4.3-1.fcrawhide
-  status: newest
-  summary: Debug information for package kew
+  binname: kew
+  visiblename: kew
+  version: 4.4.4
+  origversion: 4.4.4-1.fcrawhide
+  status: legacy
+  summary: Music for the Shell
   maintainers:
     - owen@fyralabs.com
   licenses:
     - GPL-2.0-or-later
   categories:
-    - Development/Debug
+    - Unspecified
 - repo: terra_rawhide
   srcname: kew
   binname: kew-debuginfo
   visiblename: kew-debuginfo
-  version: 4.4.3
-  origversion: 4.4.3-1.fcrawhide
-  status: newest
+  version: 4.4.4
+  origversion: 4.4.4-1.fcrawhide
+  status: legacy
   summary: Debug information for package kew
   maintainers:
     - owen@fyralabs.com
@@ -577,9 +560,9 @@
   srcname: kew
   binname: kew-debugsource
   visiblename: kew-debugsource
-  version: 4.4.3
-  origversion: 4.4.3-1.fcrawhide
-  status: newest
+  version: 4.4.4
+  origversion: 4.4.4-1.fcrawhide
+  status: legacy
   summary: Debug sources for package kew
   maintainers:
     - owen@fyralabs.com
@@ -589,10 +572,38 @@
     - Development/Debug
 - repo: terra_rawhide
   srcname: kew
+  binname: kew
+  visiblename: kew
+  version: 4.4.5
+  origversion: 4.4.5-1.fcrawhide
+  status: newest
+  summary: Music for the Shell
+  maintainers:
+    - owen@fyralabs.com
+  licenses:
+    - GPL-2.0-or-later
+  categories:
+    - Unspecified
+- repo: terra_rawhide
+  srcname: kew
+  binname: kew-debuginfo
+  visiblename: kew-debuginfo
+  version: 4.4.5
+  origversion: 4.4.5-1.fcrawhide
+  status: newest
+  summary: Debug information for package kew
+  maintainers:
+    - owen@fyralabs.com
+  licenses:
+    - GPL-2.0-or-later
+  categories:
+    - Development/Debug
+- repo: terra_rawhide
+  srcname: kew
   binname: kew-debugsource
   visiblename: kew-debugsource
-  version: 4.4.3
-  origversion: 4.4.3-1.fcrawhide
+  version: 4.4.5
+  origversion: 4.4.5-1.fcrawhide
   status: newest
   summary: Debug sources for package kew
   maintainers:
