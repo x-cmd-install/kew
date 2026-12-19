@@ -1,3 +1,39 @@
+- repo: arch
+  subrepo: extra
+  srcname: kew
+  binname: kew
+  visiblename: kew
+  version: 4.4.5
+  origversion: 4.4.5-1
+  status: newest
+  summary: Music for the Shell
+  licenses:
+    - GPL-2.0-or-later
+- repo: debian_13
+  subrepo: trixie/main
+  srcname: kew
+  binnames:
+    - kew
+  visiblename: kew
+  version: 3.2.0
+  origversion: 3.2.0+ds-1
+  status: outdated
+  maintainers:
+    - werdahias@debian.org
+  categories:
+    - misc
+- repo: aur
+  srcname: kew-git
+  binname: kew-git
+  visiblename: kew-git
+  version: v4.4.1.e7b94ca0
+  origversion: v4.4.1.e7b94ca0-1
+  status: rolling
+  summary: A command-line music player
+  maintainers:
+    - arcpie@aur
+  licenses:
+    - GPL2
 - repo: alpine_edge
   subrepo: testing
   srcname: kew
@@ -11,6 +47,22 @@
     - saijin-naib_package-maintenance@outlook.com
   licenses:
     - GPL-2.0-or-later
+- repo: opensuse_multimedia_apps_tumbleweed
+  srcname: kew
+  binnames:
+    - kew
+    - kew-debuginfo
+    - kew-debugsource
+    - kew-lang
+  visiblename: kew
+  version: 4.4.3
+  origversion: 4.4.3-96.2
+  status: outdated
+  summary: A command-line music player
+  licenses:
+    - GPL-2.0-only
+  categories:
+    - Unspecified
 - repo: alpine_edge
   subrepo: testing
   srcname: kew
@@ -40,48 +92,14 @@
     - GPL-2.0
   categories:
     - Sound
-- repo: arch
-  subrepo: extra
-  srcname: kew
-  binname: kew
-  visiblename: kew
-  version: 4.4.3
-  origversion: 4.4.3-1
-  status: outdated
-  summary: Music for the Shell
-  licenses:
-    - GPL-2.0-or-later
-- repo: arch_testing
-  subrepo: extra-testing
-  srcname: kew
-  binname: kew
-  visiblename: kew
-  version: 4.4.5
-  origversion: 4.4.5-1
-  status: newest
-  summary: Music for the Shell
-  licenses:
-    - GPL-2.0-or-later
-- repo: aur
-  srcname: kew-git
-  binname: kew-git
-  visiblename: kew-git
-  version: v4.4.1.e7b94ca0
-  origversion: v4.4.1.e7b94ca0-1
-  status: rolling
-  summary: A command-line music player
-  maintainers:
-    - arcpie@aur
-  licenses:
-    - GPL2
-- repo: debian_13
-  subrepo: trixie/main
+- repo: debian_14
+  subrepo: forky/main
   srcname: kew
   binnames:
     - kew
   visiblename: kew
-  version: 3.2.0
-  origversion: 3.2.0+ds-1
+  version: 4.2.7
+  origversion: 4.2.7+ds-1
   status: outdated
   maintainers:
     - werdahias@debian.org
@@ -117,9 +135,9 @@
   srcname: multimedia/kew
   binname: kew
   visiblename: multimedia/kew
-  version: 4.4.3
+  version: 4.4.5
   origversion: null
-  status: outdated
+  status: newest
   summary: Command-line music player with the terminal user interface (TUI)
   maintainers:
     - yuri@freebsd.org
@@ -257,9 +275,9 @@
   srcname: kew
   binname: kew
   visiblename: kew
-  version: 4.4.3
-  origversion: 4.4.3-1
-  status: outdated
+  version: 4.4.5
+  origversion: 4.4.5-1
+  status: newest
   summary: Music for the Shell
   licenses:
     - GPL-2.0-or-later
@@ -363,24 +381,8 @@
     - GPL-2.0-only
   categories:
     - Unspecified
-- repo: opensuse_multimedia_apps_tumbleweed
-  srcname: kew
-  binnames:
-    - kew
-    - kew-debuginfo
-    - kew-debugsource
-    - kew-lang
-  visiblename: kew
-  version: 4.4.3
-  origversion: 4.4.3-96.2
-  status: outdated
-  summary: A command-line music player
-  licenses:
-    - GPL-2.0-only
-  categories:
-    - Unspecified
 - repo: parrot
-  subrepo: parrot/main
+  subrepo: parrot-updates/main
   srcname: kew
   binnames:
     - kew
@@ -393,7 +395,7 @@
   categories:
     - misc
 - repo: parrot
-  subrepo: parrot-updates/main
+  subrepo: parrot/main
   srcname: kew
   binnames:
     - kew
