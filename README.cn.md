@@ -38,7 +38,7 @@ x install kew
 
 ## 流行度
 
-- **Star**: 3,249 · **Fork**: 114 · **开放 issue**: 381 · **贡献者**: 61
+- **Star**: 3,250 · **Fork**: 114 · **开放 issue**: 381 · **贡献者**: 61
 
 ## 累计统计
 
@@ -48,12 +48,12 @@ x install kew
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 2 | 0 | 0 | 2 | 4 | 29 |
-| last60d | 2026-10-20 | 4 | 1 | 0 | 8 | 4 | 117 |
-| 90d | 2026-09-20 | 10 | 5 | 0 | 22 | 4 | 413 |
-| last180d | 2026-06-22 | 29 | 16 | 0 | 42 | 5 | 1087 |
-| 360d | 2025-12-24 | 30 | 19 | 0 | 66 | 5 | 1858 |
-| last720d | 2024-12-29 | 54 | 102 | 0 | 227 | 6 | 3197 |
+| 30d | 2026-11-20 | 2 | 0 | 0 | 2 | 2 | 29 |
+| last60d | 2026-10-21 | 4 | 1 | 0 | 8 | 4 | 117 |
+| 90d | 2026-09-21 | 10 | 5 | 0 | 22 | 4 | 413 |
+| last180d | 2026-06-23 | 29 | 16 | 0 | 42 | 5 | 1087 |
+| 360d | 2025-12-25 | 30 | 19 | 0 | 66 | 5 | 1858 |
+| last720d | 2024-12-30 | 54 | 102 | 0 | 227 | 6 | 3197 |
 
 ## Release 资产
 
@@ -61,24 +61,6 @@ x install kew
 |------|-----:|----------|
 | [kew-4.4.5-windows-x64.exe](https://github.com/ravachol/kew/releases/download/v4.4.5/kew-4.4.5-windows-x64.exe) | 7.5 MiB | `native/win/x64` |
 | [kew.flatpak](https://github.com/ravachol/kew/releases/download/v4.4.5/kew.flatpak) | 1.8 MiB | `other` |
-
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/kew) 上共有 **56** 个发行版报告此项目。**8** 个 ✅ 已是最新上游版本，**39** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `4.2.7` | ⚠️ outdated |
-| Debian 14 | `4.2.7` | ⚠️ outdated |
-| Debian 13 | `3.2.0` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `3.7.3` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `2.4.2` | ⚠️ outdated |
-| Arch | `4.4.5` | ✅ latest |
-| Homebrew | `4.4.5` | ✅ latest |
-| Nix unstable | `4.4.3` | ⚠️ outdated |
-| Void | `4.4.2` | ⚠️ outdated |
-| Alpine edge | `4.2.7` | ⚠️ outdated |
-| openSUSE Tumbleweed | `4.4.3` | ⚠️ outdated |
 
 ## 改进这些数据
 
@@ -89,4 +71,4 @@ kew 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261219.yml` · 2026-12-19T06:10:41Z._
+_数据快照: `data/card/261220.yml` · 2026-12-20T05:54:26Z._
