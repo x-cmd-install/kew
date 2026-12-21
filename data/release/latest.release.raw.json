@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 7875892,
       "digest": "sha256:23fc4cc0fc323b9256120a10a8eec9c75fb53530ecf0487c39a320cddd213473",
-      "download_count": 96,
+      "download_count": 116,
       "created_at": "2026-12-17T13:10:06Z",
       "updated_at": "2026-12-17T13:10:07Z",
       "browser_download_url": "https://github.com/ravachol/kew/releases/download/v4.4.5/kew-4.4.5-windows-x64.exe"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 1865928,
       "digest": "sha256:1c0008d1492ea77cb50950ea5353ddc1f678d8f3da94dc39e196bc46434f41f6",
-      "download_count": 12,
+      "download_count": 14,
       "created_at": "2026-12-17T13:11:20Z",
       "updated_at": "2026-12-17T13:11:21Z",
       "browser_download_url": "https://github.com/ravachol/kew/releases/download/v4.4.5/kew.flatpak"
