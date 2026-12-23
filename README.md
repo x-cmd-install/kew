@@ -14,12 +14,12 @@ x install kew
 
 ## Code insight
 
-Total: **139,249** lines of code across **144** files in the top 5 languages.
+Total: **139,262** lines of code across **144** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | CHeader | 100,110 | 21,686 | 17,913 | 79 |
-| C | 35,997 | 2,139 | 8,971 | 60 |
+| C | 36,010 | 2,137 | 8,970 | 60 |
 | Cpp | 2,222 | 150 | 561 | 3 |
 | Makefile | 396 | 51 | 79 | 1 |
 | ObjectiveC | 208 | 9 | 31 | 1 |
@@ -32,35 +32,53 @@ Total: **139,249** lines of code across **144** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v4.4.5` (2026-12-17)
-- **Last commit**: 2026-12-21
+- **Latest**: `v4.4.6` (2026-12-22)
+- **Last commit**: 2026-12-23
 - **Assets in release**: 2
 
 ## Popularity
 
-- **Stars**: 3,255 · **Forks**: 115 · **Open issues**: 383 · **Contributors**: 61
+- **Stars**: 3,255 · **Forks**: 115 · **Open issues**: 383 · **Contributors**: 62
 
 ## Totals (cumulative)
 
-- **Releases**: 98 · **Merged PRs**: 134 · **Open PRs**: 1 · **Closed issues**: 377 · **Open issues**: 6 · **Commits**: 3911
+- **Releases**: 99 · **Merged PRs**: 136 · **Open PRs**: 0 · **Closed issues**: 378 · **Open issues**: 5 · **Commits**: 3917
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 2 | 0 | 1 | 2 | 2 | 28 |
-| last60d | 2026-10-23 | 4 | 1 | 1 | 10 | 4 | 89 |
-| 90d | 2026-09-23 | 8 | 5 | 1 | 23 | 4 | 355 |
-| last180d | 2026-06-25 | 29 | 16 | 1 | 44 | 5 | 894 |
-| 360d | 2025-12-27 | 30 | 19 | 1 | 66 | 5 | 1843 |
-| last720d | 2025-01-01 | 54 | 102 | 1 | 228 | 6 | 3206 |
+| 30d | 2026-11-23 | 3 | 2 | 0 | 3 | 1 | 32 |
+| last60d | 2026-10-24 | 5 | 3 | 0 | 11 | 3 | 93 |
+| 90d | 2026-09-24 | 9 | 7 | 0 | 24 | 3 | 359 |
+| last180d | 2026-06-26 | 30 | 18 | 0 | 45 | 4 | 898 |
+| 360d | 2025-12-28 | 31 | 21 | 0 | 67 | 4 | 1847 |
+| last720d | 2025-01-02 | 55 | 104 | 0 | 229 | 5 | 3212 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [kew-4.4.5-windows-x64.exe](https://github.com/ravachol/kew/releases/download/v4.4.5/kew-4.4.5-windows-x64.exe) | 7.5 MiB | `native/win/x64` |
-| [kew.flatpak](https://github.com/ravachol/kew/releases/download/v4.4.5/kew.flatpak) | 1.8 MiB | `other` |
+| [kew-4.4.6-windows-x64.exe](https://github.com/ravachol/kew/releases/download/v4.4.6/kew-4.4.6-windows-x64.exe) | 7.5 MiB | `native/win/x64` |
+| [kew.flatpak](https://github.com/ravachol/kew/releases/download/v4.4.6/kew.flatpak) | 1.8 MiB | `other` |
+
+## Distribution status
+
+Reported by **58** distros on [repology.org](https://repology.org/project/kew). **3** are ✅ on the latest upstream release, **46** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `4.2.7` | ⚠️ outdated |
+| Debian 14 | `4.2.7` | ⚠️ outdated |
+| Debian 13 | `3.2.0` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `3.7.3` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `2.4.2` | ⚠️ outdated |
+| Arch | `4.4.5` | ⚠️ outdated |
+| Homebrew | `4.4.6` | ✅ latest |
+| Nix unstable | `4.4.3` | ⚠️ outdated |
+| Void | `4.4.2` | ⚠️ outdated |
+| Alpine edge | `4.2.7` | ⚠️ outdated |
+| openSUSE Tumbleweed | `4.4.5` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -71,4 +89,4 @@ Install metadata for kew lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T07:24:37Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T06:31:11Z._
