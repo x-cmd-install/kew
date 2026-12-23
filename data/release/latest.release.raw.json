@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/ravachol/kew/releases/486388354",
-  "assets_url": "https://api.github.com/repos/ravachol/kew/releases/486388354/assets",
-  "upload_url": "https://uploads.github.com/repos/ravachol/kew/releases/486388354/assets{?name,label}",
-  "html_url": "https://github.com/ravachol/kew/releases/tag/v4.4.5",
-  "id": 486388354,
+  "url": "https://api.github.com/repos/ravachol/kew/releases/492514443",
+  "assets_url": "https://api.github.com/repos/ravachol/kew/releases/492514443/assets",
+  "upload_url": "https://uploads.github.com/repos/ravachol/kew/releases/492514443/assets{?name,label}",
+  "html_url": "https://github.com/ravachol/kew/releases/tag/v4.4.6",
+  "id": 492514443,
   "author": {
     "login": "ravachol",
     "id": 9517715,
@@ -25,22 +25,22 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOJkBsTc4c_bKC",
-  "tag_name": "v4.4.5",
+  "node_id": "RE_kwDOJkBsTc4dWyyL",
+  "tag_name": "v4.4.6",
   "target_commitish": "main",
-  "name": "v4.4.5",
+  "name": "v4.4.6",
   "draft": false,
   "immutable": false,
   "prerelease": false,
-  "created_at": "2026-12-17T13:05:36Z",
-  "updated_at": "2026-12-17T13:11:21Z",
-  "published_at": "2026-12-17T13:07:42Z",
+  "created_at": "2026-12-22T08:57:22Z",
+  "updated_at": "2026-12-22T09:01:35Z",
+  "published_at": "2026-12-22T08:58:50Z",
   "assets": [
     {
-      "url": "https://api.github.com/repos/ravachol/kew/releases/assets/895893177",
-      "id": 895893177,
-      "node_id": "RA_kwDOJkBsTc41Zj65",
-      "name": "kew-4.4.5-windows-x64.exe",
+      "url": "https://api.github.com/repos/ravachol/kew/releases/assets/920602541",
+      "id": 920602541,
+      "node_id": "RA_kwDOJkBsTc4230et",
+      "name": "kew-4.4.6-windows-x64.exe",
       "label": "",
       "uploader": {
         "login": "github-actions[bot]",
@@ -65,17 +65,17 @@
       },
       "content_type": "application/x-msdos-program",
       "state": "uploaded",
-      "size": 7875892,
-      "digest": "sha256:23fc4cc0fc323b9256120a10a8eec9c75fb53530ecf0487c39a320cddd213473",
-      "download_count": 131,
-      "created_at": "2026-12-17T13:10:06Z",
-      "updated_at": "2026-12-17T13:10:07Z",
-      "browser_download_url": "https://github.com/ravachol/kew/releases/download/v4.4.5/kew-4.4.5-windows-x64.exe"
+      "size": 7876740,
+      "digest": "sha256:16318af207131d1c9de69e2b8bd7a66585337476cb8b28e1a66f28d5cc350427",
+      "download_count": 54,
+      "created_at": "2026-12-22T09:01:34Z",
+      "updated_at": "2026-12-22T09:01:35Z",
+      "browser_download_url": "https://github.com/ravachol/kew/releases/download/v4.4.6/kew-4.4.6-windows-x64.exe"
     },
     {
-      "url": "https://api.github.com/repos/ravachol/kew/releases/assets/895897992",
-      "id": 895897992,
-      "node_id": "RA_kwDOJkBsTc41ZlGI",
+      "url": "https://api.github.com/repos/ravachol/kew/releases/assets/920601427",
+      "id": 920601427,
+      "node_id": "RA_kwDOJkBsTc4230NT",
       "name": "kew.flatpak",
       "label": "",
       "uploader": {
@@ -101,16 +101,16 @@
       },
       "content_type": "application/vnd.flatpak",
       "state": "uploaded",
-      "size": 1865928,
-      "digest": "sha256:1c0008d1492ea77cb50950ea5353ddc1f678d8f3da94dc39e196bc46434f41f6",
-      "download_count": 16,
-      "created_at": "2026-12-17T13:11:20Z",
-      "updated_at": "2026-12-17T13:11:21Z",
-      "browser_download_url": "https://github.com/ravachol/kew/releases/download/v4.4.5/kew.flatpak"
+      "size": 1864008,
+      "digest": "sha256:36fd2b0015f2efda3ac1319d2af925707fffc44467a876b84114f7d71c228c5d",
+      "download_count": 4,
+      "created_at": "2026-12-22T09:01:18Z",
+      "updated_at": "2026-12-22T09:01:19Z",
+      "browser_download_url": "https://github.com/ravachol/kew/releases/download/v4.4.6/kew.flatpak"
     }
   ],
-  "tarball_url": "https://api.github.com/repos/ravachol/kew/tarball/v4.4.5",
-  "zipball_url": "https://api.github.com/repos/ravachol/kew/zipball/v4.4.5",
-  "body": "## kew 4.4.5\r\n\r\n- Fix windows build error in 4.4.4.\r\n\r\n#### Enhancement\r\n\r\n- kew shuffle list \\<.m3u list name\\> and kew shuffle play \\<path\\> are now possible. By @roverton.\r\n\r\n- kew \\<search term\\> command now takes you to search view if there are multiple hits. By @ravachol and @petoem.\r\n\r\n- Add support for fixed-distance seeking alongside the existing progress-bar-based seeking. By @kann4n.\r\n\r\n#### Bug fixes\r\n\r\n- Fix SMTC support on Windows. By @ravachol.\r\n\r\n- Fix kew.desktop shortcut so it only uses kew play if there are files selected. By @ArrBrants and @petoem, suggested by Xeniume.\r\n\r\n- Fix race condition that messed with playlist/album order. By @ravachol. Reported by @imjrj.\r\n\r\n- Fix a slight distortion at the beginning of a song after a switch sometimes. By @ravachol.\r\n\r\n- Fix many minor issues in the sys module (mpris, notifications, etc). By @ravachol.\r\n\r\n- Fix cover being printed on the third columen instead of the second in landscape mode. By @ravachol.\r\n\r\n- Fix first ascii cover character being black. By @ravachol.\r\n\r\n- Fix mpris / playerctl not setting repeat state until the next song. By @ravachol. Found by @roadbloack.\r\n\r\nThanks to new sponsor @zuusuuz!",
-  "mentions_count": 7
+  "tarball_url": "https://api.github.com/repos/ravachol/kew/tarball/v4.4.6",
+  "zipball_url": "https://api.github.com/repos/ravachol/kew/zipball/v4.4.6",
+  "body": "## kew 4.4.6\r\n\r\n#### Enhancements\r\n\r\n- keybindings: accept arrow aliases and reject unknown bindings. By @Arrbrants.\r\n\r\n#### Bug fixes\r\n\r\n- Fix kew could be started by Linux and run a hot loop, due to a problem with the desktop shortcut where it was advertised as a directory handler, which depending on the setup could lead to this. By @ravachol. Reported by @ochamekan.\r\n\r\n- Fix Failed to restart kew via execvp: No such file or directory on macos. By @petoem.\r\n\r\n- Fix kew still doesn't clear the terminal state when exited with Ctrl-C. By @ravachol. Reported by @yurivict.\r\n\r\n- Fix trim buffer overflow and extract_extension UTF-8 bounds check. By @vefose.\r\n",
+  "mentions_count": 5
 }
