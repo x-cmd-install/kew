@@ -38,22 +38,22 @@ Total: **139,262** lines of code across **144** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 3,255 · **Forks**: 115 · **Open issues**: 383 · **Contributors**: 62
+- **Stars**: 3,256 · **Forks**: 115 · **Open issues**: 383 · **Contributors**: 62
 
 ## Totals (cumulative)
 
-- **Releases**: 99 · **Merged PRs**: 136 · **Open PRs**: 0 · **Closed issues**: 378 · **Open issues**: 5 · **Commits**: 3917
+- **Releases**: 99 · **Merged PRs**: 136 · **Open PRs**: 1 · **Closed issues**: 378 · **Open issues**: 5 · **Commits**: 3917
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 3 | 2 | 0 | 3 | 1 | 32 |
-| last60d | 2026-10-24 | 5 | 3 | 0 | 11 | 3 | 93 |
-| 90d | 2026-09-24 | 9 | 7 | 0 | 24 | 3 | 359 |
-| last180d | 2026-06-26 | 30 | 18 | 0 | 45 | 4 | 898 |
-| 360d | 2025-12-28 | 31 | 21 | 0 | 67 | 4 | 1847 |
-| last720d | 2025-01-02 | 55 | 104 | 0 | 229 | 5 | 3212 |
+| 30d | 2026-11-24 | 3 | 2 | 1 | 3 | 1 | 32 |
+| last60d | 2026-10-25 | 5 | 3 | 1 | 10 | 3 | 93 |
+| 90d | 2026-09-25 | 9 | 7 | 1 | 24 | 3 | 359 |
+| last180d | 2026-06-27 | 30 | 18 | 1 | 45 | 4 | 898 |
+| 360d | 2025-12-29 | 31 | 21 | 1 | 65 | 4 | 1847 |
+| last720d | 2025-01-03 | 55 | 104 | 1 | 229 | 5 | 3212 |
 
 ## Release assets
 
@@ -61,24 +61,6 @@ Total: **139,262** lines of code across **144** files in the top 5 languages.
 |-------|-----:|--------|
 | [kew-4.4.6-windows-x64.exe](https://github.com/ravachol/kew/releases/download/v4.4.6/kew-4.4.6-windows-x64.exe) | 7.5 MiB | `native/win/x64` |
 | [kew.flatpak](https://github.com/ravachol/kew/releases/download/v4.4.6/kew.flatpak) | 1.8 MiB | `other` |
-
-## Distribution status
-
-Reported by **58** distros on [repology.org](https://repology.org/project/kew). **3** are ✅ on the latest upstream release, **46** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `4.2.7` | ⚠️ outdated |
-| Debian 14 | `4.2.7` | ⚠️ outdated |
-| Debian 13 | `3.2.0` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `3.7.3` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `2.4.2` | ⚠️ outdated |
-| Arch | `4.4.5` | ⚠️ outdated |
-| Homebrew | `4.4.6` | ✅ latest |
-| Nix unstable | `4.4.3` | ⚠️ outdated |
-| Void | `4.4.2` | ⚠️ outdated |
-| Alpine edge | `4.2.7` | ⚠️ outdated |
-| openSUSE Tumbleweed | `4.4.5` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -89,4 +71,4 @@ Install metadata for kew lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T06:31:11Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T07:00:09Z._

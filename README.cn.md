@@ -38,22 +38,22 @@ x install kew
 
 ## 流行度
 
-- **Star**: 3,255 · **Fork**: 115 · **开放 issue**: 383 · **贡献者**: 62
+- **Star**: 3,256 · **Fork**: 115 · **开放 issue**: 383 · **贡献者**: 62
 
 ## 累计统计
 
-- **发布数**: 99 · **已合并 PR**: 136 · **开放 PR**: 0 · **已关闭 issue**: 378 · **开放 issue**: 5 · **提交数**: 3917
+- **发布数**: 99 · **已合并 PR**: 136 · **开放 PR**: 1 · **已关闭 issue**: 378 · **开放 issue**: 5 · **提交数**: 3917
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 3 | 2 | 0 | 3 | 1 | 32 |
-| last60d | 2026-10-24 | 5 | 3 | 0 | 11 | 3 | 93 |
-| 90d | 2026-09-24 | 9 | 7 | 0 | 24 | 3 | 359 |
-| last180d | 2026-06-26 | 30 | 18 | 0 | 45 | 4 | 898 |
-| 360d | 2025-12-28 | 31 | 21 | 0 | 67 | 4 | 1847 |
-| last720d | 2025-01-02 | 55 | 104 | 0 | 229 | 5 | 3212 |
+| 30d | 2026-11-24 | 3 | 2 | 1 | 3 | 1 | 32 |
+| last60d | 2026-10-25 | 5 | 3 | 1 | 10 | 3 | 93 |
+| 90d | 2026-09-25 | 9 | 7 | 1 | 24 | 3 | 359 |
+| last180d | 2026-06-27 | 30 | 18 | 1 | 45 | 4 | 898 |
+| 360d | 2025-12-29 | 31 | 21 | 1 | 65 | 4 | 1847 |
+| last720d | 2025-01-03 | 55 | 104 | 1 | 229 | 5 | 3212 |
 
 ## Release 资产
 
@@ -61,24 +61,6 @@ x install kew
 |------|-----:|----------|
 | [kew-4.4.6-windows-x64.exe](https://github.com/ravachol/kew/releases/download/v4.4.6/kew-4.4.6-windows-x64.exe) | 7.5 MiB | `native/win/x64` |
 | [kew.flatpak](https://github.com/ravachol/kew/releases/download/v4.4.6/kew.flatpak) | 1.8 MiB | `other` |
-
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/kew) 上共有 **58** 个发行版报告此项目。**3** 个 ✅ 已是最新上游版本，**46** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `4.2.7` | ⚠️ outdated |
-| Debian 14 | `4.2.7` | ⚠️ outdated |
-| Debian 13 | `3.2.0` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `3.7.3` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `2.4.2` | ⚠️ outdated |
-| Arch | `4.4.5` | ⚠️ outdated |
-| Homebrew | `4.4.6` | ✅ latest |
-| Nix unstable | `4.4.3` | ⚠️ outdated |
-| Void | `4.4.2` | ⚠️ outdated |
-| Alpine edge | `4.2.7` | ⚠️ outdated |
-| openSUSE Tumbleweed | `4.4.5` | ⚠️ outdated |
 
 ## 改进这些数据
 
@@ -89,4 +71,4 @@ kew 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261223.yml` · 2026-12-23T06:31:11Z._
+_数据快照: `data/card/261224.yml` · 2026-12-24T07:00:10Z._
