@@ -14,12 +14,12 @@ x install kew
 
 ## Code insight
 
-Total: **139,262** lines of code across **144** files in the top 5 languages.
+Total: **139,289** lines of code across **144** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | CHeader | 100,110 | 21,686 | 17,913 | 79 |
-| C | 36,010 | 2,137 | 8,970 | 60 |
+| C | 36,037 | 2,137 | 8,972 | 60 |
 | Cpp | 2,222 | 150 | 561 | 3 |
 | Makefile | 396 | 51 | 79 | 1 |
 | ObjectiveC | 208 | 9 | 31 | 1 |
@@ -33,27 +33,27 @@ Total: **139,262** lines of code across **144** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v4.4.6` (2026-12-22)
-- **Last commit**: 2026-12-23
+- **Last commit**: 2026-12-25
 - **Assets in release**: 2
 
 ## Popularity
 
-- **Stars**: 3,256 · **Forks**: 115 · **Open issues**: 383 · **Contributors**: 62
+- **Stars**: 3,258 · **Forks**: 115 · **Open issues**: 383 · **Contributors**: 62
 
 ## Totals (cumulative)
 
-- **Releases**: 99 · **Merged PRs**: 136 · **Open PRs**: 1 · **Closed issues**: 378 · **Open issues**: 5 · **Commits**: 3917
+- **Releases**: 99 · **Merged PRs**: 137 · **Open PRs**: 0 · **Closed issues**: 378 · **Open issues**: 5 · **Commits**: 3930
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 3 | 2 | 1 | 3 | 1 | 32 |
-| last60d | 2026-10-25 | 5 | 3 | 1 | 10 | 3 | 93 |
-| 90d | 2026-09-25 | 9 | 7 | 1 | 24 | 3 | 359 |
-| last180d | 2026-06-27 | 30 | 18 | 1 | 45 | 4 | 898 |
-| 360d | 2025-12-29 | 31 | 21 | 1 | 65 | 4 | 1847 |
-| last720d | 2025-01-03 | 55 | 104 | 1 | 229 | 5 | 3212 |
+| 30d | 2026-11-25 | 3 | 3 | 0 | 3 | 1 | 41 |
+| last60d | 2026-10-26 | 5 | 4 | 0 | 10 | 3 | 102 |
+| 90d | 2026-09-26 | 9 | 8 | 0 | 23 | 3 | 368 |
+| last180d | 2026-06-28 | 30 | 19 | 0 | 45 | 4 | 907 |
+| 360d | 2025-12-30 | 31 | 22 | 0 | 65 | 4 | 1856 |
+| last720d | 2025-01-04 | 55 | 105 | 0 | 229 | 5 | 3225 |
 
 ## Release assets
 
@@ -71,4 +71,4 @@ Install metadata for kew lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T07:00:09Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T06:56:06Z._
