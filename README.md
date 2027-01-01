@@ -33,27 +33,27 @@ Total: **139,746** lines of code across **146** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v4.4.6` (2026-12-22)
-- **Last commit**: 2026-12-29
+- **Last commit**: 2026-12-31
 - **Assets in release**: 2
 
 ## Popularity
 
-- **Stars**: 3,262 · **Forks**: 116 · **Open issues**: 384 · **Contributors**: 63
+- **Stars**: 3,263 · **Forks**: 117 · **Open issues**: 384 · **Contributors**: 64
 
 ## Totals (cumulative)
 
-- **Releases**: 99 · **Merged PRs**: 139 · **Open PRs**: 0 · **Closed issues**: 381 · **Open issues**: 3 · **Commits**: 3970
+- **Releases**: 99 · **Merged PRs**: 140 · **Open PRs**: 0 · **Closed issues**: 381 · **Open issues**: 3 · **Commits**: 3972
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 3 | 5 | 0 | 4 | 1 | 66 |
-| last60d | 2026-11-01 | 4 | 6 | 0 | 11 | 1 | 110 |
-| 90d | 2026-10-02 | 7 | 9 | 0 | 22 | 1 | 314 |
-| last180d | 2026-07-04 | 22 | 21 | 0 | 45 | 2 | 811 |
-| 360d | 2026-01-05 | 31 | 23 | 0 | 66 | 2 | 1882 |
-| last720d | 2025-01-10 | 55 | 107 | 0 | 232 | 3 | 3255 |
+| 30d | 2026-12-02 | 3 | 6 | 0 | 4 | 1 | 67 |
+| last60d | 2026-11-02 | 4 | 7 | 0 | 10 | 1 | 111 |
+| 90d | 2026-10-03 | 7 | 10 | 0 | 22 | 1 | 315 |
+| last180d | 2026-07-05 | 22 | 22 | 0 | 45 | 2 | 812 |
+| 360d | 2026-01-06 | 31 | 24 | 0 | 65 | 2 | 1883 |
+| last720d | 2025-01-11 | 55 | 108 | 0 | 232 | 3 | 3256 |
 
 ## Release assets
 
@@ -71,4 +71,4 @@ Install metadata for kew lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T07:16:12Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T07:40:08Z._
